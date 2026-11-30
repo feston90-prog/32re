@@ -1,0 +1,62 @@
+# Website Project Brief
+
+_Status: draft from the first interview (2026-11-30). Open questions at the bottom._
+
+## The business
+- ODM/OEM manufacturing facility in China: a one-stop solution from drawing to delivered product.
+- **Core category:** high-end lighting.
+- **Growing category:** decorative items, e.g. steel candleholders. More categories planned.
+- **Markets:** Scandinavia, Germany, United States.
+
+## Who the site is for
+- **Design companies and brands** worldwide that have ideas, sketches or technical drawings and need a precise, high-quality manufacturer.
+- B2B only. Visitors are designers, product developers and sourcing managers.
+
+## What the site must do
+**Goal:** convince a design brand that it's safe to trust us with their product, and get them to email us about a project.
+
+- **Primary action:** email us (clear, repeated "Start a project" calls to action that open email).
+- Most client work is under **NDA**, so the site leads with **capabilities and process**, not client designs. We only show products we're allowed to show.
+
+## What we can show
+- Certifications
+- Factory photos / video
+- Product portfolio photos (only approved items)
+- Client names / logos (only with permission)
+
+## Capabilities
+**Materials & processes:**
+- Metal work (steel, aluminium, brass: cutting, bending, welding, spinning, CNC)
+- Glass (shades, diffusers)
+- Finishing (powder coating, plating, brushing, painting, patina)
+- Electrical / LED assembly
+
+**Services beyond production:**
+- Design engineering (sketch → production-ready drawings)
+- Prototyping & samples
+- Certification support (CE / UL / ETL etc. for the target market)
+- Packaging & shipping to EU / US
+
+**MOQ & lead times:** not shown on site. Discussed per project.
+
+## Look & language
+- **Style:** Scandinavian minimal. White space, calm typography, large product and factory photography.
+- **Language:** English only.
+
+## Proposed sitemap
+1. **Home:** one-line promise, key capabilities, trust strip (certifications + client logos), "Start a project"
+2. **Capabilities:** materials, processes, finishes, electrical
+3. **How we work:** drawing → engineering → sample → production → QC → certification → shipping, plus how we protect your designs (NDA)
+4. **Selected work:** approved products only, grouped by Lighting / Decor
+5. **Factory & quality:** facility, equipment, QC, certifications
+6. **About:** story, team, years in business
+7. **Contact:** email, what to include in a first message (sketches, quantities, target market), location
+
+## Open questions (still needed)
+- [ ] Company name, logo, and existing domain (if any)
+- [ ] Contact email address to show on the site
+- [ ] Links to 2–3 competitor websites
+- [ ] Years in business, factory size, number of staff
+- [ ] Exact list of certifications
+- [ ] Which client names/logos we're allowed to show
+- [ ] Photos: factory, team, approved products
