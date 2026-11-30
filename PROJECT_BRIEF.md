@@ -3,7 +3,7 @@
 _Status: draft from the first interview (2026-11-30). Open questions at the bottom._
 
 ## The business
-- ODM/OEM manufacturing facility in China: a one-stop solution from drawing to delivered product.
+- ODM manufacturing facility in China (ODM only: do not mention OEM anywhere): a one-stop solution from drawing to delivered product.
 - **Core category:** high-end lighting.
 - **Growing category:** decorative items, e.g. steel candleholders. More categories planned.
 - **Markets:** Scandinavia, Germany, United States.
