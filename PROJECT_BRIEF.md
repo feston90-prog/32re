@@ -49,7 +49,7 @@ _Status: draft from the first interview (2026-11-30). Open questions at the bott
 **MOQ & lead times:** not shown on site. Discussed per project.
 
 ## Look & language
-- **Style:** Scandinavian minimal. White space, calm typography, large product and factory photography.
+- **Style:** warm Scandinavian, extremely professional. Linen-white background, light oak and warm charcoal, soft lamplight accent, Manrope + Inter type, calm spacing. Visitors should feel no doubt that they want to work with us.
 - **Language:** English only.
 
 ## Proposed sitemap
