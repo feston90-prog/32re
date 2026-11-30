@@ -4,7 +4,7 @@ _Status: draft from the first interview (2026-11-30). Open questions at the bott
 
 ## The business
 - ODM manufacturing facility in China (ODM only: do not mention OEM anywhere): a one-stop solution from drawing to delivered product.
-- **Core category:** high-end lighting.
+- **Core category:** high-end lighting: indoor, outdoor, and portable battery-powered lighting (strong expertise in outdoor and battery products).
 - **Growing category:** decorative items, e.g. steel candleholders. More categories planned.
 - **Markets:** worldwide (strongest in Scandinavia, Germany, United States).
 - **Components line:** for some customers we supply only components (CNC machining, forging, die casting and other metal processes), made to their drawing.
