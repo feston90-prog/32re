@@ -33,7 +33,7 @@ FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
 
 NDA = """<div class="nda">
   <svg viewBox="0 0 44 44" aria-hidden="true"><rect x="8" y="20" width="28" height="18" rx="3"/><path d="M14 20 v-6 a8 8 0 0 1 16 0 v6"/><circle cx="22" cy="29" r="2.5"/></svg>
-  <div><h3 style="margin-bottom:8px">Your designs stay yours.</h3><p>We are glad to sign an NDA before you share any drawings. Client designs are never shown, sold or reused, which is why this site shows the kinds of products we make rather than our customers' work.</p></div>
+  <div><h3 style="margin-bottom:8px">Your designs stay yours.</h3><p>We are glad to sign an NDA before you share any drawings. Your designs are never sold or reused, and we only show products our clients have allowed us to show.</p></div>
 </div>"""
 
 CTA = f"""<section class="band contact"><div class="wrap">
@@ -85,6 +85,8 @@ def main():
     shutil.copy(SRC / "styles.css", DIST / "styles.css")
     (DIST / "_preview").mkdir()
     shutil.copy(SRC / "styles.css", DIST / "_preview" / "styles.css")
+    shutil.copytree(SRC / "img", DIST / "img")
+    shutil.copytree(SRC / "img", DIST / "_preview" / "img")
     blocks = {"{{LAMP}}": (SRC / "lamp.svg").read_text(), "{{PRODS}}": (SRC / "prods.html").read_text(),
               "{{NDA}}": NDA, "{{CTA}}": CTA}
     for page in sorted((SRC / "pages").glob("*.html")):
