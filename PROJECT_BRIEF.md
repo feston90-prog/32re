@@ -52,11 +52,20 @@ _Status: draft from the first interview (2026-11-30). Open questions at the bott
 6. **About:** story, team, years in business
 7. **Contact:** email, what to include in a first message (sketches, quantities, target market), location
 
+## Company facts (from the client, 2026-11-30)
+- Name: Prime Solutions Co., Ltd.
+- Contact email: Feston@primesolutionscoltd.com
+- Established 2022 · 3,000 m² facility · 30 employees
+- Certifications: ISO 9001, BSCI, CE, UL / ETL, RoHS (client says it holds all of these)
+
+## Competitor notes
+**Lumos (lumos.dk, Aarhus, Denmark):** design and sourcing partner plus its own retail lamp shop (Shopify).
+- Says it sources through BSCI-certified partners and never claims its own factory. **Our edge: we ARE the factory, so no middleman.**
+- Weak points: mixed B2B and retail message, thin process explanation, one generic form with no file upload, no email or phone shown, no client logos, factory info, numbers or case studies, and some placeholder content.
+- Worth matching: a clear one-line promise, a short "how we work" section, CE/RoHS/BSCI on the homepage, lifestyle photography of lamps in interiors.
+
 ## Open questions (still needed)
-- [ ] Company name, logo, and existing domain (if any)
-- [ ] Contact email address to show on the site
-- [ ] Links to 2–3 competitor websites
-- [ ] Years in business, factory size, number of staff
-- [ ] Exact list of certifications
+- [ ] Logo, and domain (primesolutionscoltd.com?)
+- [ ] 1–2 more competitor websites
 - [ ] Which client names/logos we're allowed to show
 - [ ] Photos: factory, team, approved products
