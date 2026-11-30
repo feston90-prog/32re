@@ -1,0 +1,96 @@
+<title>Website Versions</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a calm contact sheet for choosing between drafts
+   IDEA a designer's proof sheet: every version laid out with its thumbnail and what makes it different
+   PICTURE the six screenshots themselves, large, in a grid
+   COLOUR linen white, warm charcoal ink, lamplight accent (matches the latest site)
+   TYPE Manrope + Inter
+   LAYOUT title and how-to across the top; 3 columns of version cards on laptop, 2 at 720px, 1 on phone */
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#1a1816);--ink:light-dark(#2a2622,#f1ece5);--soft:light-dark(#6b635b,#b3aaa0);--line:light-dark(#e6e0d7,#34302b);--panel:light-dark(#f3efe8,#221f1c);--glow:#f0c27a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(32px,5vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2{font-family:Manrope,Inter,sans-serif;font-weight:600;letter-spacing:-.025em;line-height:1.12;margin:0}
+h1{font-size:clamp(32px,4vw,48px)}
+h2{font-size:21px}
+p{margin:0}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 48px;align-items:end;margin-bottom:36px}
+.top p{color:var(--soft);font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 22px}
+.card{display:flex;flex-direction:column;gap:12px;border:1px solid var(--line);border-radius:12px;padding:14px 14px 18px;background:var(--bg)}
+.shot{display:block;aspect-ratio:16/10;border-radius:8px;overflow:hidden;background:var(--panel);border:1px solid var(--line)}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.meta{display:flex;gap:8px;flex-wrap:wrap;font-size:13px}
+.tag{background:var(--panel);border-radius:999px;padding:3px 10px;white-space:nowrap}
+.tag.now{background:var(--glow);color:#2a2622}
+.card ul{margin:0;padding-left:18px;color:var(--soft);font-size:15px;display:grid;gap:4px;flex:1}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:6px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;font-size:15px}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.note{margin-top:36px;font-size:14px;color:var(--soft)}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.grid,.top{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+<div class="band"><div class="wrap">
+  <div class="top">
+    <h1>Prime Solutions website: all versions</h1>
+    <p>Every version made so far, saved as it was. Open a website to click through it, or the PDF to share it. Tell me which one to continue from, or which parts to combine.</p>
+  </div>
+  <div class="grid">
+
+    <article class="card">
+      <a class="shot" href="v1-first-draft/index.html"><img src="v1-first-draft/thumb.jpg" alt="Version 1 preview"></a>
+      <div class="meta"><span class="tag">Version 1</span><span class="tag">One page</span></div>
+      <h2>First draft</h2>
+      <ul><li>White, technical look</li><li>Lamp drawing: your drawing to finished product</li><li>Capabilities, process, factory, contact</li></ul>
+      <div class="btns"><a class="btn" href="v1-first-draft/index.html">Open website</a><a class="btn ghost" href="pdfs/v1-first-draft.pdf">PDF</a></div>
+    </article>
+
+    <article class="card">
+      <a class="shot" href="v2-story/index.html"><img src="v2-story/thumb.jpg" alt="Version 2 preview"></a>
+      <div class="meta"><span class="tag">Version 2</span><span class="tag">One page</span></div>
+      <h2>Story in chapters</h2>
+      <ul><li>Told like a story: "Once there was a measurement engineer…"</li><li>Six chapters, including components</li><li>Serif storytelling text</li></ul>
+      <div class="btns"><a class="btn" href="v2-story/index.html">Open website</a><a class="btn ghost" href="pdfs/v2-story.pdf">PDF</a></div>
+    </article>
+
+    <article class="card">
+      <a class="shot" href="v3-clean-facts/index.html"><img src="v3-clean-facts/thumb.jpg" alt="Version 3 preview"></a>
+      <div class="meta"><span class="tag">Version 3</span><span class="tag">One page</span></div>
+      <h2>Clean facts</h2>
+      <ul><li>Humble, factual text instead of a story</li><li>White look, bold headings</li><li>Outdoor and battery lighting added</li></ul>
+      <div class="btns"><a class="btn" href="v3-clean-facts/index.html">Open website</a><a class="btn ghost" href="pdfs/v3-clean-facts.pdf">PDF</a></div>
+    </article>
+
+    <article class="card">
+      <a class="shot" href="v4-warm-scandinavian/index.html"><img src="v4-warm-scandinavian/thumb.jpg" alt="Version 4 preview"></a>
+      <div class="meta"><span class="tag">Version 4</span><span class="tag">One page</span></div>
+      <h2>Warm Scandinavian</h2>
+      <ul><li>Same text as version 3</li><li>Linen white, light oak, warm charcoal</li><li>Lighter, refined headings</li></ul>
+      <div class="btns"><a class="btn" href="v4-warm-scandinavian/index.html">Open website</a><a class="btn ghost" href="pdfs/v4-warm-scandinavian.pdf">PDF</a></div>
+    </article>
+
+    <article class="card">
+      <a class="shot" href="v5-multipage/index.html"><img src="v5-multipage/thumb.jpg" alt="Version 5 preview"></a>
+      <div class="meta"><span class="tag">Version 5</span><span class="tag">6 pages</span></div>
+      <h2>Separate pages</h2>
+      <ul><li>Home, About us, Quality, Lighting, Components, Contact</li><li>Warm Scandinavian look, drawings instead of photos</li><li>Contact form that prepares an email; ISO removed</li></ul>
+      <div class="btns"><a class="btn" href="v5-multipage/index.html">Open website</a><a class="btn ghost" href="pdfs/v5-multipage.pdf">PDF</a></div>
+    </article>
+
+    <article class="card">
+      <a class="shot" href="v6-multipage-photos/index.html"><img src="v6-multipage-photos/thumb.jpg" alt="Version 6 preview"></a>
+      <div class="meta"><span class="tag">Version 6</span><span class="tag">6 pages</span><span class="tag now">Latest</span></div>
+      <h2>Separate pages with photos</h2>
+      <ul><li>Same pages as version 5</li><li>Your real product and room photos, banners removed</li><li>Short description of each product</li></ul>
+      <div class="btns"><a class="btn" href="v6-multipage-photos/index.html">Open website</a><a class="btn ghost" href="pdfs/v6-multipage-photos.pdf">PDF</a></div>
+    </article>
+
+  </div>
+  <p class="note">In the multi-page versions, use the menu at the top of each page to move between pages, and your browser's back button to return here.</p>
+</div></div>
