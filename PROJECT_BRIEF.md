@@ -6,7 +6,15 @@ _Status: draft from the first interview (2026-11-30). Open questions at the bott
 - ODM manufacturing facility in China (ODM only: do not mention OEM anywhere): a one-stop solution from drawing to delivered product.
 - **Core category:** high-end lighting.
 - **Growing category:** decorative items, e.g. steel candleholders. More categories planned.
-- **Markets:** Scandinavia, Germany, United States.
+- **Markets:** worldwide (strongest in Scandinavia, Germany, United States).
+- **Components line:** for some customers we supply only components (CNC machining, forging, die casting and other metal processes), made to their drawing.
+
+## The story (the site is told as a light fairy tale, in chapters)
+- Founder: Danish, trained measurement engineer, deep process knowledge.
+- Has lived and worked in China for 6 years; founded Prime Solutions in 2022.
+- The heart of the factory is quality: every product is checked against the approved sample.
+- Excellent communication; as a Scandinavian he understands clients' needs: "we speak the same language".
+- Chapters: 1 the engineer, 2 the journey east, 3 quality, 4 we speak your language, 5 lighting, 6 components, then "the next chapter" (contact).
 
 ## Who the site is for
 - **Design companies and brands** worldwide that have ideas, sketches or technical drawings and need a precise, high-quality manufacturer.
