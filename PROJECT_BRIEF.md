@@ -60,6 +60,11 @@ _Status: draft from the first interview (2026-11-30). Open questions at the bott
 - Edit pages in `site/src/pages/`, shared styles in `site/src/styles.css`.
 - Run `python3 site/build.py` → finished site in `site/dist/` (upload that folder to any host).
 
+## Production wording (IMPORTANT)
+- Never claim in-house production, "our own factory", "under one roof" or similar.
+- Do not mention which steps are or are not done in-house.
+- Say instead that every step is managed and controlled directly by us.
+
 ## Company facts (from the client, 2026-11-30)
 - Name: Prime Solutions Co., Ltd.
 - Contact email: Feston@primesolutionscoltd.com
@@ -68,7 +73,7 @@ _Status: draft from the first interview (2026-11-30). Open questions at the bott
 
 ## Competitor notes
 **Lumos (lumos.dk, Aarhus, Denmark):** design and sourcing partner plus its own retail lamp shop (Shopify).
-- Says it sources through BSCI-certified partners and never claims its own factory. **Our edge: we ARE the factory, so no middleman.**
+- Says it sources through BSCI-certified partners and never claims its own factory. **Our edge: Scandinavian management that controls every step directly.**
 - Weak points: mixed B2B and retail message, thin process explanation, one generic form with no file upload, no email or phone shown, no client logos, factory info, numbers or case studies, and some placeholder content.
 - Worth matching: a clear one-line promise, a short "how we work" section, CE/RoHS/BSCI on the homepage, lifestyle photography of lamps in interiors.
 
