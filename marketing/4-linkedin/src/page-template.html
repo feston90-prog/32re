@@ -1,0 +1,61 @@
+<title>LinkedIn Copy Kit</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a calm copy-and-paste kit for one founder
+   IDEA the website's own linen-and-oak look, like a printed press kit with tear-off cards
+   PICTURE the two finished banners shown as they will appear
+   COLOUR linen white ground, warm charcoal ink, oak panels, lamplight accent for buttons
+   TYPE Manrope headings + Inter text, as on the website
+   LAYOUT one reading column of cards, sticky section nav; same on phone */
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#1d1a17);--ink:light-dark(#2a2622,#efe9e1);--mute:light-dark(#6f655b,#b3a99d);--card:light-dark(#ffffff,#26221e);--oak:light-dark(#e9dcc8,#3a3128);--line:light-dark(#e6ded2,#3a332c);--acc:#f0c27a;--accink:#2a2622}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;margin:0;overflow-x:clip}
+.wrap{max-width:760px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+header{background:var(--oak);padding-block:40px 28px}
+h1{font:700 clamp(32px,6vw,46px)/1.05 Manrope,sans-serif;letter-spacing:-.02em;margin:0 0 10px}
+header p{margin:0;color:var(--ink);max-width:60ch}
+.rule{margin-top:16px;font-size:14px;background:var(--bg);border-radius:10px;padding:12px 14px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:6px;overflow-x:auto;padding-block:10px}
+nav a{flex:none;white-space:nowrap;color:var(--ink);text-decoration:none;font-weight:500;font-size:14px;padding:8px 12px;border-radius:999px;background:var(--oak)}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
+h2{font:700 28px/1.15 Manrope,sans-serif;letter-spacing:-.02em;margin:48px 0 14px;scroll-margin-top:70px}
+.lead{color:var(--mute);font-size:15px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:14px 0}
+.ch{display:flex;justify-content:space-between;align-items:center;gap:12px}
+h3{font:600 17px/1.3 Manrope,sans-serif;margin:0}
+.info h3{margin-bottom:6px}
+.body p{margin:10px 0}
+.body ul,.body ol{padding-left:22px;margin:10px 0}
+.cp{font:600 15px Inter,sans-serif;background:var(--acc);color:var(--accink);border:0;border-radius:10px;min-height:44px;padding:0 18px;cursor:pointer;flex:none}
+.cp:hover{filter:brightness(.95)}
+.cp:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.cp.ok{background:var(--ink);color:var(--bg)}
+.meta{font-size:13px;color:var(--mute);margin-top:8px}
+.tags{color:#a8772c;font-weight:500;font-size:15px;overflow-wrap:anywhere}
+.photo{background:var(--oak);border-radius:10px;padding:10px 12px;margin-top:10px;font-size:15px}
+code{font-size:14px;background:var(--oak);padding:1px 5px;border-radius:5px;overflow-wrap:anywhere}
+.ban{display:block;width:100%;border-radius:10px;border:1px solid var(--line);margin:4px 0 14px}
+footer{color:var(--mute);font-size:14px;padding-block:40px}
+</style>
+<header><div class="wrap">
+<h1>LinkedIn copy kit</h1>
+<p>Prime Solutions Co., Ltd. Profile texts, company page, the first 8 posts and a 30-minute weekly routine. Tap <strong>Copy</strong> and paste into LinkedIn.</p>
+<div class="rule">{{RULE}}</div>
+</div></header>
+<nav><div class="wrap">{{NAV}}</div></nav>
+<main class="wrap">{{BODY}}</main>
+<footer class="wrap">Banner image files and this text are also saved in the project under marketing/4-linkedin.</footer>
+<script>
+{
+document.addEventListener('click',async e=>{
+  const b=e.target.closest('.cp');if(!b)return;
+  const t=document.getElementById(b.dataset.t).value;
+  try{await navigator.clipboard.writeText(t);b.textContent='Copied';b.classList.add('ok')}
+  catch(err){const ta=document.getElementById(b.dataset.t);ta.hidden=false;ta.style.width='100%';ta.style.height='160px';ta.select();b.textContent='Select and copy'}
+  setTimeout(()=>{b.textContent='Copy';b.classList.remove('ok')},1800);
+});
+}
+</script>
