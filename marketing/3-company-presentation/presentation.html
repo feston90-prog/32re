@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en" class="v-b">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Prime Solutions Presentation</title>
+<!--
+  Prime Solutions Co., Ltd. - company presentation (source file)
+
+  ONE source, TWO versions:
+    Version A  (?v=a)  with client product photos.  INTERNAL: PENDING CLIENT APPROVAL - do not send yet.
+    Version B  (?v=b)  no client photos, drawings only. Ready to send.
+
+  Elements with class "only-a" appear only in version A, "only-b" only in version B.
+  Edit text directly below, then run:  python3 build.py   (makes both PDFs)
+
+  Wording rules: ODM only (never OEM). No ISO 9001. No client names.
+  Never claim in-house production / own factory / under one roof.
+  Say: every step is managed and controlled directly by us.
+-->
+<style>
+/* VOICE work: a calm, printed company brochure for design brands
+   IDEA an engineer's drawing set: lamps drawn as technical line drawings with dimensions
+   PICTURE cover: a dimensioned pendant drawing (B) or an interior photo (A)
+   COLOUR linen #fbfaf7, light oak #e9dcc8, warm charcoal #2a2622, lamplight #f0c27a
+   TYPE Manrope + Inter
+   LAYOUT 1280x720 slides; in the preview they scale to the screen width and stack */
+@font-face{font-family:Manrope;font-weight:200 800;font-style:normal;src:url(fonts/manrope-latin.woff2) format('woff2')}
+@font-face{font-family:Inter;font-weight:100 900;font-style:normal;src:url(fonts/inter-latin.woff2) format('woff2')}
+:root{--linen:#fbfaf7;--oak:#e9dcc8;--oak2:#f3ece1;--ink:#2a2622;--soft:#6b635b;--line:#e2dacd;--glow:#f0c27a;--z:1;
+  --tb:light-dark(#efe9df,#1d1a17);--tbink:light-dark(#2a2622,#f1ece5);--tbsoft:light-dark(#6b635b,#b3aaa0);color-scheme:light dark}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--tb);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,.num{font-family:Manrope,Inter,sans-serif;letter-spacing:-.025em;margin:0}
+p{margin:0}
+.v-b .only-a,.v-a .only-b{display:none!important}
+
+/* ---------- preview bar (screen only) ---------- */
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--tb) 94%,transparent);backdrop-filter:blur(8px);color:var(--tbink);padding:12px max(4vw,16px,env(safe-area-inset-right,0px)) 12px max(4vw,16px,env(safe-area-inset-left,0px));display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between;border-bottom:1px solid color-mix(in srgb,var(--tbink) 14%,transparent)}
+body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-inset-top,0px);background:var(--tb);z-index:6}
+.bar b{font:600 15px Manrope,sans-serif}
+.seg{display:flex;border:1.5px solid var(--tbink);border-radius:8px;overflow:hidden}
+.seg button{font:600 14px Inter,sans-serif;padding:9px 14px;min-height:40px;border:0;background:transparent;color:var(--tbink);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--tbink);color:var(--tb)}
+.note{font-size:14px;color:var(--tbsoft);flex-basis:100%}
+.deck{display:flex;flex-direction:column;align-items:center;gap:20px;padding:24px max(4vw,16px,env(safe-area-inset-right,0px)) 48px max(4vw,16px,env(safe-area-inset-left,0px))}
+
+/* ---------- slide ---------- */
+.page{zoom:var(--z);width:1280px;height:720px;flex:none;position:relative;overflow:hidden;background:var(--linen);color:var(--ink);padding:64px 80px 0;counter-increment:pg;box-shadow:0 1px 3px rgba(42,38,34,.12)}
+.page.dark{background:var(--ink);color:var(--linen)}
+.foot{position:absolute;left:80px;right:80px;bottom:30px;display:flex;justify-content:space-between;font-size:13px;color:var(--soft);border-top:1px solid var(--line);padding-top:12px}
+.foot::after{content:counter(pg)}
+.dark .foot{color:#b3aaa0;border-color:#4a433c}
+h2{font-size:44px;font-weight:600;line-height:1.08;max-width:18ch}
+.lead{font-size:19px;line-height:1.55;color:var(--soft);max-width:52ch;margin-top:18px}
+.dark .lead{color:#cfc6bb}
+.lead+.lead{margin-top:12px}
+.ticks{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:9px;font-size:16px}
+.ticks li{display:grid;grid-template-columns:22px 1fr;gap:8px}
+.ticks li::before{content:"";width:13px;height:7px;border-left:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg) translate(2px,5px)}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--glow)}
+svg.dr{stroke:var(--ink);stroke-width:1.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+svg.dr .g{fill:var(--glow);stroke:none;opacity:.55}
+svg.dr .f{fill:var(--ink);stroke:none}
+
+/* cover */
+.cover{display:grid;grid-template-columns:1fr 520px;padding:0}
+.cover .txt{padding:64px 64px 56px 80px;display:flex;flex-direction:column}
+.brand{font:700 20px Manrope,sans-serif;letter-spacing:-.02em}
+.brand span{color:var(--soft);font-weight:500}
+.cover h1{font-size:62px;font-weight:600;line-height:1.04;margin-top:auto;max-width:12ch}
+.cover .sub{font-size:20px;color:var(--soft);margin-top:24px;max-width:34ch;line-height:1.5}
+.cover .contact{margin-top:auto;display:flex;gap:40px;font-size:15px;border-top:1px solid var(--line);padding-top:18px}
+.cover .contact small{display:block;color:var(--soft);font-size:13px;margin-bottom:2px}
+.cover .art{position:relative;background:var(--oak);overflow:hidden}
+.cover .art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cover .art svg{position:absolute;inset:0;width:100%;height:100%}
+.chip{position:absolute;left:24px;bottom:24px;background:var(--linen);border-radius:6px;padding:9px 14px;font-size:13px;color:var(--ink)}
+
+/* who */
+.two{display:grid;grid-template-columns:1fr 420px;gap:64px;align-items:start}
+.facts{position:absolute;left:80px;right:80px;bottom:84px;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;border-top:1px solid var(--line);padding-top:22px}
+.num{font-size:42px;font-weight:600;line-height:1}
+.facts p{color:var(--soft);font-size:15px;margin-top:8px}
+.map text{font:500 16px Inter,sans-serif;fill:var(--soft);stroke:none}
+
+/* what */
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
+.cat{background:var(--oak2);border-radius:10px;padding:18px 18px 20px}
+.cat svg{width:84px;height:84px;display:block;margin:-4px 0 8px -6px}
+.cat h3,.step h3,.chk h3,.cert h3,.pt h3{font-size:17px;font-weight:700;letter-spacing:-.01em}
+.cat p{font-size:14.5px;color:var(--soft);margin-top:6px;line-height:1.5}
+.comp{margin-top:16px;background:var(--ink);color:var(--linen);border-radius:10px;padding:20px 26px;display:grid;grid-template-columns:300px 1fr;gap:28px;align-items:center}
+.comp h3{font-size:21px;font-weight:600;line-height:1.2}
+.comp .sm{font-size:14px;color:#cfc6bb;margin-top:6px}
+.procs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.procs div{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:500}
+.procs svg{width:52px;height:52px;flex:none;stroke:var(--linen)}
+.mats{margin-top:14px;font-size:14.5px;color:var(--soft)}
+
+/* how */
+.steps{position:relative;display:grid;grid-template-columns:repeat(7,1fr);gap:14px;margin-top:44px}
+.steps::before{content:"";position:absolute;left:12px;right:60px;top:12px;border-top:1.5px dashed #b9ad9c}
+.step{position:relative}
+.step i{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--ink);color:var(--linen);font:700 13px Manrope,sans-serif;font-style:normal;margin-bottom:16px}
+.step:nth-child(3) i,.step:nth-child(5) i{background:var(--glow);color:var(--ink)}
+.step p{font-size:14px;color:var(--soft);margin-top:6px;line-height:1.5}
+.svc{position:absolute;left:80px;right:80px;bottom:84px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.svc div{border-top:1.5px solid var(--ink);padding-top:12px}
+.svc h3{font-size:16px;font-weight:700}
+.svc p{font-size:14px;color:var(--soft);margin-top:4px}
+
+/* quality */
+.q{display:grid;grid-template-columns:1fr 480px;gap:56px}
+.chks{margin-top:24px;display:grid;gap:0}
+.chk{display:grid;grid-template-columns:34px 1fr;gap:6px 12px;padding:11px 0;border-top:1px solid var(--line)}
+.chk i{font:700 14px Manrope,sans-serif;font-style:normal;color:var(--soft);padding-top:2px}
+.chk p{grid-column:2;font-size:14.5px;color:var(--soft)}
+.qfig{height:290px;border-radius:10px;overflow:hidden;background:var(--oak2);position:relative}
+.qfig img{width:100%;height:100%;object-fit:cover}
+.qfig svg{position:absolute;inset:0;width:100%;height:100%}
+.qfig text{font:500 14px Inter,sans-serif;fill:var(--ink);stroke:none}
+.certs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.cert{border:1.5px solid var(--line);border-radius:10px;padding:12px 16px}
+.cert h3{font-family:Manrope,sans-serif;font-size:20px}
+.cert p{font-size:13.5px;color:var(--soft);margin-top:2px;line-height:1.4}
+
+/* partnership */
+.pts{position:absolute;left:80px;right:80px;bottom:96px;display:grid;grid-template-columns:1fr 1fr;gap:26px 48px;border-top:1px solid var(--line);padding-top:28px}
+.pt{display:grid;grid-template-columns:52px 1fr;gap:4px 16px}
+.pt svg{grid-row:span 2;width:48px;height:48px;stroke:var(--ink);stroke-width:1.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.pt p{font-size:15px;color:var(--soft);line-height:1.5}
+.bub{position:absolute;right:80px;top:64px;width:330px;height:270px}
+
+/* products */
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px 18px;margin-top:26px}
+.grid figure{margin:0}
+.grid img{width:100%;height:190px;object-fit:cover;border-radius:8px;background:var(--oak2);display:block}
+.grid figcaption{font-size:15px;font-weight:600;margin-top:9px}
+
+/* contact */
+.end{display:grid;grid-template-columns:1fr 380px;gap:64px;align-items:start}
+.end h2{font-size:50px;max-width:15ch}
+.mailbig{display:inline-block;margin-top:32px;font:600 26px Manrope,sans-serif;letter-spacing:-.01em;color:var(--linen);text-decoration:none;border-bottom:2px solid var(--glow);padding-bottom:4px}
+.web{margin-top:14px;font-size:17px;color:#cfc6bb}
+.web a{color:inherit;text-decoration:none}
+.inc{background:#35302b;border-radius:12px;padding:26px 28px;margin-top:4px}
+.inc h3{font-size:18px;font-weight:700}
+.inc .ticks{font-size:15px;color:#e6dfd5}
+.lampglow{position:absolute;right:-60px;top:-120px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(240,194,122,.28),rgba(240,194,122,0) 65%);pointer-events:none}
+
+@media print{
+  @page{size:1280px 720px;margin:0}
+  body{background:none}
+  .bar{display:none}
+  body::before{display:none}
+  .deck{display:block;padding:0}
+  .page{zoom:1;box-shadow:none;break-after:page}
+  .page:last-child{break-after:auto}
+}
+@media (max-width:600px){.bar b{font-size:14px}.seg button{padding:8px 10px;font-size:13px}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <symbol id="d-pendant" viewBox="0 0 120 120"><circle class="g" cx="60" cy="70" r="20"/><path d="M60 4v26M53 4h14"/><path d="M28 64Q28 32 60 32Q92 32 92 64Z"/><path d="M52 64a8 8 0 0 0 16 0"/></symbol>
+  <symbol id="d-table" viewBox="0 0 120 120"><ellipse class="g" cx="60" cy="66" rx="26" ry="10"/><path d="M40 28h40l11 34H29Z"/><path d="M60 62v38"/><ellipse cx="60" cy="103" rx="20" ry="4.5"/></symbol>
+  <symbol id="d-outdoor" viewBox="0 0 120 120"><circle class="g" cx="64" cy="58" r="16"/><rect x="24" y="30" width="10" height="56" rx="2"/><path d="M34 44h12"/><path d="M44 36h40l-7-9H51Z"/><rect x="48" y="36" width="32" height="42"/><path d="M64 36v42"/><rect x="51" y="78" width="26" height="6" rx="1"/></symbol>
+  <symbol id="d-portable" viewBox="0 0 120 120"><ellipse class="g" cx="60" cy="58" rx="24" ry="12"/><path d="M34 52Q34 24 60 24Q86 24 86 52Z"/><path d="M60 24v-8"/><rect x="54" y="52" width="12" height="38" rx="3"/><rect x="44" y="90" width="32" height="10" rx="5"/><circle class="f" cx="54" cy="95" r="1.6"/><circle class="f" cx="60" cy="95" r="1.6"/><circle cx="66" cy="95" r="1.6"/></symbol>
+  <symbol id="d-candle" viewBox="0 0 120 120"><circle class="g" cx="60" cy="30" r="15"/><path d="M60 22c5 6 5 12 0 14c-5-2-5-8 0-14Z"/><rect x="53" y="40" width="14" height="28"/><path d="M42 70h36M46 70v22M74 70v22"/><ellipse cx="60" cy="96" rx="22" ry="4.5"/></symbol>
+  <symbol id="d-cnc" viewBox="0 0 120 120"><circle cx="60" cy="60" r="36"/><circle cx="60" cy="60" r="13"/><g><circle cx="60" cy="34" r="4"/><circle cx="82.5" cy="47" r="4"/><circle cx="82.5" cy="73" r="4"/><circle cx="60" cy="86" r="4"/><circle cx="37.5" cy="73" r="4"/><circle cx="37.5" cy="47" r="4"/></g><path d="M60 16v12M60 92v12M16 60h12M92 60h12" stroke-dasharray="3 3"/></symbol>
+  <symbol id="d-forge" viewBox="0 0 120 120"><circle cx="34" cy="78" r="16"/><circle cx="34" cy="78" r="7"/><circle cx="88" cy="40" r="11"/><circle cx="88" cy="40" r="4.5"/><path d="M45 66L80 32M48 90L95 50"/></symbol>
+  <symbol id="d-cast" viewBox="0 0 120 120"><rect x="20" y="70" width="80" height="18" rx="3"/><path d="M28 70V44M38 70V38M48 70V34M58 70V32M68 70V34M78 70V38M88 70V44"/><path d="M20 94h80" stroke-dasharray="3 3"/></symbol>
+  <symbol id="d-more" viewBox="0 0 120 120"><path d="M30 80h60M30 80l8-30h44l8 30M44 50V36h32v14"/><path d="M52 64h16"/></symbol>
+ </defs>
+</svg>
+
+<div class="bar">
+  <b>Prime Solutions · company presentation</b>
+  <div class="seg" role="group" aria-label="Version">
+    <button id="btn-b" data-v="b" aria-pressed="true">B · Ready to send</button>
+    <button id="btn-a" data-v="a" aria-pressed="false">A · With photos</button>
+  </div>
+  <p class="note" id="note"></p>
+</div>
+
+<main class="deck">
+
+<!-- 1 COVER -->
+<section class="page cover">
+  <div class="txt">
+    <div class="brand">Prime Solutions <span>Co., Ltd.</span></div>
+    <h1>High-end lighting, made exactly as you designed it.</h1>
+    <p class="sub">A Danish-led ODM manufacturer in China, making high-end lighting and precision components for design brands worldwide.</p>
+    <div class="contact">
+      <div><small>Email</small>Feston@primesolutionscoltd.com</div>
+      <div><small>Website</small>primesolutionscoltd.com</div>
+    </div>
+  </div>
+  <div class="art">
+    <img class="only-a" src="img/room-three-tier-pendant.jpg" alt="Three-tier linen pendant in a sunlit living room">
+    <svg class="only-b dr" viewBox="0 0 520 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs><radialGradient id="cg"><stop offset="0" stop-color="#f0c27a" stop-opacity=".75"/><stop offset="1" stop-color="#f0c27a" stop-opacity="0"/></radialGradient></defs>
+      <circle cx="260" cy="420" r="210" fill="url(#cg)" stroke="none"/>
+      <path d="M260 0v206M244 0h32" stroke-width="2"/>
+      <path d="M110 392C110 282 172 214 260 214C348 214 410 282 410 392Z" stroke-width="2.4" fill="#fbfaf7"/>
+      <path d="M104 392h312" stroke-width="2.4"/>
+      <path d="M232 392a28 28 0 0 0 56 0" stroke-width="2"/>
+      <path d="M260 170v370" stroke-width="1" stroke-dasharray="14 5 2 5"/>
+      <path d="M110 400v74M410 400v74M120 462h280" stroke-width="1"/>
+      <path d="M110 462l14-5v10ZM410 462l-14-5v10Z" class="f"/>
+      <path d="M418 214h48M418 392h48M454 224v158" stroke-width="1"/>
+      <path d="M454 214l-5 14h10ZM454 392l-5-14h10Z" class="f"/>
+      <g style="font:500 16px Inter,sans-serif" fill="#2a2622" stroke="none">
+        <text x="260" y="452" text-anchor="middle">Ø 420</text>
+        <text x="0" y="0" transform="translate(444 303) rotate(-90)" text-anchor="middle">310</text>
+      </g>
+      <g stroke-width="1.2">
+        <rect x="252" y="584" width="236" height="96" fill="#fbfaf7"/>
+        <path d="M252 616h236M252 648h236M370 616v64"/>
+      </g>
+      <g style="font:500 13px Inter,sans-serif" fill="#2a2622" stroke="none">
+        <text x="266" y="605" style="font-weight:600">Your design</text>
+        <text x="266" y="637">Drawing</text><text x="384" y="637">Sample</text>
+        <text x="266" y="669">Rev. B</text><text x="384" y="669">Approved ✓</text>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<!-- 2 WHO WE ARE -->
+<section class="page">
+  <div class="two">
+    <div>
+      <h2>A Danish-led manufacturer in China.</h2>
+      <p class="lead">Prime Solutions was founded in 2022 by a Danish measurement engineer who has lived and worked in China for six years. We combine Scandinavian management and design understanding with a skilled team, and every step of production is managed and controlled directly by us.</p>
+      <ul class="ticks">
+        <li>Trained measurement engineer with in-depth process knowledge</li>
+        <li>Personally involved and close to every project</li>
+        <li>ODM partner for design brands, strongest in Scandinavia, Germany and the US</li>
+      </ul>
+    </div>
+    <svg class="dr map" viewBox="0 0 400 300" style="width:420px;height:300px;margin-top:10px" aria-hidden="true">
+      <path d="M70 200C140 50 270 50 330 160" stroke="#9a8f82" stroke-width="2.4" stroke-dasharray="8 8"/>
+      <circle class="f" cx="70" cy="200" r="13"/>
+      <circle cx="330" cy="160" r="30" fill="#f0c27a" stroke="none" opacity=".35"/>
+      <circle cx="330" cy="160" r="17" fill="#f0c27a" stroke="none"/>
+      <circle class="f" cx="330" cy="160" r="6.5"/>
+      <text x="70" y="240" text-anchor="middle">Denmark</text>
+      <text x="330" y="208" text-anchor="middle">China</text>
+    </svg>
+  </div>
+  <div class="facts">
+    <div><div class="num">2022</div><p>Founded</p></div>
+    <div><div class="num">3,000 m²</div><p>Facility in China</p></div>
+    <div><div class="num">30</div><p>Employees</p></div>
+    <div><div class="num">6 years</div><p>Founder's experience in China</p></div>
+  </div>
+  <div class="foot"><span>Prime Solutions Co., Ltd. · Who we are</span></div>
+</section>
+
+<!-- 3 WHAT WE MAKE -->
+<section class="page">
+  <h2>What we make.</h2>
+  <p class="lead" style="max-width:70ch">Lighting is our main focus. Every product is made to our client's own design, from the first sample to the last unit.</p>
+  <div class="cats">
+    <div class="cat"><svg class="dr"><use href="#d-pendant"/></svg><h3>Indoor lighting</h3><p>Pendants, floor, table and wall lamps in metal, glass, fabric, paper and stone.</p></div>
+    <div class="cat"><svg class="dr"><use href="#d-outdoor"/></svg><h3>Outdoor lighting</h3><p>Garden, path and wall lights built for outdoor use.</p></div>
+    <div class="cat"><svg class="dr"><use href="#d-portable"/></svg><h3>Portable battery lighting</h3><p>Rechargeable lamps for indoors and out, including the battery electronics.</p></div>
+    <div class="cat"><svg class="dr"><use href="#d-candle"/></svg><h3>Steel decor</h3><p>Candleholders and decorative objects in steel, a growing category.</p></div>
+  </div>
+  <div class="comp">
+    <div><h3>Precision components, made to your drawing.</h3><p class="sm">For customers who need only the parts.</p></div>
+    <div class="procs">
+      <div><svg class="dr"><use href="#d-cnc"/></svg>CNC machining</div>
+      <div><svg class="dr"><use href="#d-forge"/></svg>Forging</div>
+      <div><svg class="dr"><use href="#d-cast"/></svg>Die casting</div>
+      <div><svg class="dr"><use href="#d-more"/></svg>Other metal processes</div>
+    </div>
+  </div>
+  <p class="mats">Materials and processes we manage: steel, aluminium and brass, glass shades and diffusers, finishing (powder coating, plating, brushing, patina), and electrical and LED assembly.</p>
+  <div class="foot"><span>Prime Solutions Co., Ltd. · What we make</span></div>
+</section>
+
+<!-- 4 HOW WE WORK -->
+<section class="page">
+  <h2>How we work, from idea to delivery.</h2>
+  <p class="lead" style="max-width:70ch">One team and one point of contact for every step, with updates and photos along the way.</p>
+  <div class="steps">
+    <div class="step"><i>1</i><h3>Your idea</h3><p>Send a sketch, render or CAD file. We are glad to sign an NDA first.</p></div>
+    <div class="step"><i>2</i><h3>Engineering</h3><p>We detail the design for production, review it and quote.</p></div>
+    <div class="step"><i>3</i><h3>Sample</h3><p>You review and approve a physical sample. It becomes the standard.</p></div>
+    <div class="step"><i>4</i><h3>Production</h3><p>Every step managed and controlled directly by us.</p></div>
+    <div class="step"><i>5</i><h3>Quality control</h3><p>Checked against your approved sample at every stage.</p></div>
+    <div class="step"><i>6</i><h3>Certification</h3><p>Support with CE, UL / ETL and RoHS for your market.</p></div>
+    <div class="step"><i>7</i><h3>Delivery</h3><p>Packed to your needs and shipped worldwide.</p></div>
+  </div>
+  <div class="svc">
+    <div><h3>Design engineering</h3><p>From sketch to production-ready drawings.</p></div>
+    <div><h3>Prototyping and samples</h3><p>Hold, light and approve before production.</p></div>
+    <div><h3>Certification support</h3><p>Prepared for testing in the market you sell in.</p></div>
+    <div><h3>Packaging and shipping</h3><p>Retail or protective packaging, to EU, US and beyond.</p></div>
+  </div>
+  <div class="foot"><span>Prime Solutions Co., Ltd. · How we work</span></div>
+</section>
+
+<!-- 5 QUALITY -->
+<section class="page">
+  <div class="q">
+    <div>
+      <h2>Checked against your sample, at every stage.</h2>
+      <p class="lead">Our production is managed by a trained measurement engineer. For us, measuring is not a final step. It is part of every step, from raw material to packed product.</p>
+      <div class="chks">
+        <div class="chk"><i>1</i><h3>Incoming material inspection</h3><p>Metal, glass and components are measured before production.</p></div>
+        <div class="chk"><i>2</i><h3>In-process checks</h3><p>Dimensions, welds and finishes are checked against the approved sample.</p></div>
+        <div class="chk"><i>3</i><h3>Electrical safety testing</h3><p>Every lighting unit is tested before packing.</p></div>
+        <div class="chk"><i>4</i><h3>Final inspection and report</h3><p>You receive photos and a report before your goods are shipped.</p></div>
+      </div>
+    </div>
+    <div>
+      <div class="qfig">
+        <img class="only-a" src="img/detail-brass.jpg" alt="Brushed brass detail on a lamp">
+        <svg class="only-b dr" viewBox="0 0 480 290" aria-hidden="true">
+          <g transform="translate(50 22)"><circle class="g" cx="240" cy="150" r="96"/>
+          <rect x="150" y="96" width="180" height="108" rx="4" stroke-width="2" fill="#fbfaf7"/>
+          <rect x="196" y="74" width="88" height="22" rx="2" stroke-width="2" fill="#fbfaf7"/>
+          <path d="M240 56v170" stroke-width="1" stroke-dasharray="12 4 2 4"/>
+          <path d="M150 210v36M330 210v36M160 236h160" stroke-width="1"/>
+          <path d="M150 236l12-4.5v9ZM330 236l-12-4.5v9Z" class="f"/>
+          <path d="M336 96h50M336 204h50M376 106v88" stroke-width="1"/>
+          <path d="M376 96l-4.5 12h9ZM376 204l-4.5-12h9Z" class="f"/>
+          <text x="240" y="230" text-anchor="middle">Ø 60.00 ±0.05</text>
+          <text x="0" y="0" transform="translate(366 150) rotate(-90)" text-anchor="middle">36.0</text></g>
+          <text x="24" y="40" style="font-weight:600">Measured, not guessed</text>
+          <text x="24" y="60" fill="#6b635b">Every part against the approved sample</text>
+        </svg>
+      </div>
+      <div class="certs">
+        <div class="cert"><h3>BSCI</h3><p>Responsible and ethical working conditions</p></div>
+        <div class="cert"><h3>CE</h3><p>European safety, health and environmental rules</p></div>
+        <div class="cert"><h3>UL / ETL</h3><p>Electrical safety for North America</p></div>
+        <div class="cert"><h3>RoHS</h3><p>Restriction of hazardous substances</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>Prime Solutions Co., Ltd. · Quality</span></div>
+</section>
+
+<!-- 6 COMMUNICATION & PARTNERSHIP -->
+<section class="page">
+  <h2>Clear communication. Your designs stay yours.</h2>
+  <p class="lead" style="max-width:58ch">With Scandinavian management, we share the design culture of many of our clients. We understand the details that matter: the feel of a finish, the quality of the light, the precision of a joint.</p>
+  <svg class="bub" viewBox="0 0 400 320" aria-hidden="true">
+    <rect x="40" y="50" width="200" height="96" rx="20" fill="#2a2622"/><path d="M80 146l-10 34 40-34z" fill="#2a2622"/>
+    <rect x="160" y="160" width="200" height="96" rx="20" fill="#f0c27a"/><path d="M320 256l10 30-40-30z" fill="#f0c27a"/>
+    <g stroke="#fbfaf7" stroke-width="8" stroke-linecap="round"><path d="M76 86h124M76 112h84"/></g>
+    <g stroke="#2a2622" stroke-width="8" stroke-linecap="round"><path d="M196 196h124M196 222h84"/></g>
+  </svg>
+  <div class="pts">
+    <div class="pt"><svg viewBox="0 0 48 48"><circle cx="24" cy="17" r="8"/><path d="M9 41c2-9 8-13 15-13s13 4 15 13"/></svg><h3>One point of contact</h3><p>From your first email to delivery, in clear English.</p></div>
+    <div class="pt"><svg viewBox="0 0 48 48"><rect x="6" y="13" width="36" height="26" rx="4"/><circle cx="24" cy="26" r="7"/><path d="M17 13l3-5h8l3 5"/></svg><h3>Photo updates</h3><p>Regular photos during production, and a report before shipping.</p></div>
+    <div class="pt"><svg viewBox="0 0 48 48"><path d="M24 6l19 34H5Z"/><path d="M24 19v10M24 34v1"/></svg><h3>Open about challenges</h3><p>If something needs attention, we tell you early, with a proposed solution.</p></div>
+    <div class="pt"><svg viewBox="0 0 48 48"><rect x="10" y="22" width="28" height="19" rx="3"/><path d="M16 22v-6a8 8 0 0 1 16 0v6"/><circle cx="24" cy="31" r="2.5"/></svg><h3>NDA, and your designs stay yours</h3><p>We are glad to sign an NDA before you share drawings. Your designs are never sold or reused.</p></div>
+  </div>
+  <div class="foot"><span>Prime Solutions Co., Ltd. · Communication and partnership</span></div>
+</section>
+
+<!-- 7 SELECTED PRODUCTS (version A only; photos pending client approval) -->
+<section class="page only-a">
+  <h2 style="max-width:none">Selected products we have made.</h2>
+  <p class="lead" style="max-width:70ch">A few of the lamps we have manufactured, each made to our client's own design.</p>
+  <div class="grid">
+    <figure><img src="img/pendant-three-tier-linen.jpg" alt=""><figcaption>Three-tier linen pendant</figcaption></figure>
+    <figure><img src="img/pendant-paper-lantern.jpg" alt=""><figcaption>Paper lantern pendant</figcaption></figure>
+    <figure><img src="img/pendant-wave.jpg" alt=""><figcaption>Wave pendant</figcaption></figure>
+    <figure><img src="img/pendant-travertine.jpg" alt=""><figcaption>Travertine pendant</figcaption></figure>
+    <figure><img src="img/pendant-double-cone-red.jpg" alt=""><figcaption>Double-cone pendant</figcaption></figure>
+    <figure><img src="img/pendant-double-cone-linen.jpg" alt=""><figcaption>Double-cone pendant, linen</figcaption></figure>
+    <figure><img src="img/pendant-tiered-red-trim.jpg" alt=""><figcaption>Tiered pendant with trim</figcaption></figure>
+    <figure><img src="img/floor-lamp-linen-brass.jpg" alt=""><figcaption>Linen floor lamp</figcaption></figure>
+  </div>
+  <div class="foot"><span>Prime Solutions Co., Ltd. · Selected products</span></div>
+</section>
+
+<!-- 8 CONTACT -->
+<section class="page dark">
+  <div class="lampglow"></div>
+  <div class="end">
+    <div>
+      <h2>Send us a drawing for a free manufacturability review.</h2>
+      <p class="lead">Share a sketch, render or CAD file. We will look at materials, processes and cost, and reply personally with questions, suggestions and a quote. No obligation, and we are glad to sign an NDA first.</p>
+      <a class="mailbig" href="mailto:Feston@primesolutionscoltd.com">Feston@primesolutionscoltd.com</a>
+      <p class="web"><a href="https://primesolutionscoltd.com">primesolutionscoltd.com</a></p>
+    </div>
+    <div class="inc">
+      <h3>Helpful to include</h3>
+      <ul class="ticks">
+        <li>Sketches, renders or CAD drawings (STEP, DWG, PDF)</li>
+        <li>Materials and finishes you have in mind</li>
+        <li>Estimated quantities</li>
+        <li>Target market, for certification</li>
+        <li>Your timeline</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot"><span>Prime Solutions Co., Ltd. · Danish-led ODM manufacturer, China</span></div>
+</section>
+
+</main>
+
+<script>
+{
+  const notes={a:'Version A uses client product photos. Internal only: pending client approval, do not send yet.',b:'Version B has no client photos (drawings only). Ready to send now.'};
+  const root=document.documentElement;
+  const setV=v=>{
+    root.classList.remove('v-a','v-b');root.classList.add('v-'+v);
+    document.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.v===v)));
+    document.getElementById('note').textContent=notes[v];
+  };
+  let v='b';
+  try{const q=new URLSearchParams(location.search).get('v');if(q==='a'||q==='b')v=q;}catch(e){}
+  if(location.hash==='#version-a')v='a';
+  setV(v);
+  document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>setV(b.dataset.v)));
+  const fit=()=>{const w=document.querySelector('.deck').clientWidth;const pad=parseFloat(getComputedStyle(document.querySelector('.deck')).paddingLeft)*2;root.style.setProperty('--z',Math.min(1,(w-pad)/1280).toFixed(4));};
+  const ro=new ResizeObserver(fit);ro.observe(document.querySelector('.deck'));fit();
+  window.addEventListener('beforeprint',()=>root.style.setProperty('--z','1'));
+}
+</script>
+</body>
+</html>
