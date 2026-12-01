@@ -12,6 +12,8 @@ def key(p): return KEY.get(p, p)
 def inline_imgs(html):
     def rep(m):
         f = DIST / m.group(1)
+        if not f.exists():
+            return m.group(0)
         return 'src="data:image/jpeg;base64,' + base64.b64encode(f.read_bytes()).decode() + '"'
     return re.sub(r'src="(img/[^"]+)"', rep, html)
 

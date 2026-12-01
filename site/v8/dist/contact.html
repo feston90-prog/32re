@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact · Prime Solutions</title>
+<meta name="description" content="Contact Prime Solutions Co., Ltd. about your lighting or component project. Every inquiry is read and answered personally.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><nav class="nav" aria-label="Main"><ul class="left"><li><a href="about.html">About us</a></li><li><a href="quality.html">Quality</a></li><li><a href="lighting.html">Lighting</a></li></ul><a class="logo" href="index.html">prime solutions<span>.</span></a><ul class="right"><li><a href="components.html">Components</a></li><li><a href="contact.html" aria-current="page">Contact</a></li></ul></nav></header>
+<main>
+<section class="band opener"><div class="wrap">
+  <div><p class="crumb"><a href="index.html">Home</a> / Contact</p><h1>We would love to hear about your project.</h1></div>
+  <p class="lead">Whether it is a new lamp or a set of components, send us what you have. We reply personally with questions, suggestions and a quote. No obligation.</p>
+</div></section>
+
+<section class="band" style="padding-top:clamp(32px,4vw,56px)"><div class="wrap cgrid">
+  <div style="display:flex;flex-direction:column;gap:24px">
+    <h2>Email us directly.</h2>
+    <a class="bigmail" href="mailto:Feston@primesolutionscoltd.com?subject=New%20project%20inquiry">Feston@primesolutionscoltd.com</a>
+    <p class="lead">Attach sketches, renders or drawings (STEP, DWG, PDF). We are glad to sign an NDA before you share anything.</p>
+    <div class="card">
+      <h3>Helpful to include</h3>
+      <ul><li>What you would like to make</li><li>Materials and finishes you have in mind</li><li>Estimated quantities</li><li>Target market, for certification</li><li>Your timeline</li></ul>
+    </div>
+  </div>
+
+  <form class="brief" id="brief" novalidate>
+    <h3>Or prepare your email here</h3>
+    <p class="small">Fill in what you know. When you press the button, your email program opens with everything filled in, ready to send.</p>
+    <div class="row2">
+      <label for="f-name">Your name<input id="f-name" name="name" autocomplete="name"></label>
+      <label for="f-company">Company<input id="f-company" name="company" autocomplete="organization"></label>
+    </div>
+    <div class="row2">
+      <label for="f-type">Project type<select id="f-type" name="type"><option>Lighting</option><option>Components</option><option>Both</option><option>Not sure yet</option></select></label>
+      <label for="f-qty">Estimated quantity<input id="f-qty" name="qty" placeholder="e.g. 500 pieces"></label>
+    </div>
+    <div class="row2">
+      <label for="f-market">Target market<input id="f-market" name="market" placeholder="e.g. EU, US"></label>
+      <label for="f-time">Timeline<input id="f-time" name="time" placeholder="e.g. samples in March"></label>
+    </div>
+    <label for="f-msg">About your project<textarea id="f-msg" name="msg" placeholder="Describe your product, materials and finishes. You can attach drawings in the email."></textarea></label>
+    <div class="cta"><button class="btn" type="submit">Open email with my details</button></div>
+    <p class="formdone" id="done" hidden>Your email program should now open. If it does not, please send your details to Feston@primesolutionscoltd.com.</p>
+  </form>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="grid3">
+    <div class="card"><h3>Personal replies</h3><p>Every inquiry is read and answered personally, in English.</p></div>
+    <div class="card"><h3>Your designs stay yours</h3><p>We are glad to sign an NDA before you share any drawings.</p></div>
+    <div class="card"><h3>Where we are</h3><p>Our 3,000 m² facility in China, with Scandinavian management on site.</p></div>
+  </div>
+</div></section>
+
+<script>
+{
+  const f = document.getElementById('brief');
+  f.addEventListener('submit', e => {
+    e.preventDefault();
+    const v = id => document.getElementById(id).value.trim();
+    const lines = ['Name: ' + v('f-name'), 'Company: ' + v('f-company'), 'Project type: ' + v('f-type'),
+      'Estimated quantity: ' + v('f-qty'), 'Target market: ' + v('f-market'), 'Timeline: ' + v('f-time'), '', v('f-msg')];
+    const subject = 'New ' + v('f-type').toLowerCase() + ' project inquiry' + (v('f-company') ? ' from ' + v('f-company') : '');
+    location.href = 'mailto:Feston@primesolutionscoltd.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\n'));
+    document.getElementById('done').hidden = false;
+  });
+}
+</script>
+</main>
+<footer><div class="wrap">
+  <div><b>Prime Solutions Co., Ltd.</b><p style="margin-top:10px;max-width:42ch">Danish-led ODM manufacturing of high-end lighting and precision components. Every step controlled directly by us.</p></div>
+  <div><b>Pages</b><ul><li><a href="about.html">About us</a></li><li><a href="quality.html">Quality</a></li><li><a href="lighting.html">Lighting</a></li><li><a href="components.html">Components</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+  <div><b>Contact</b><ul><li><a href="mailto:Feston@primesolutionscoltd.com">Feston@primesolutionscoltd.com</a></li><li>Replies personally, in English</li></ul></div>
+  <p class="legal">© 2026 Prime Solutions Co., Ltd.</p>
+</div></footer>
+</body>
+</html>
