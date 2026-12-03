@@ -1,0 +1,138 @@
+<title>Logo Proposals</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a calm design-studio presentation board
+   IDEA a printed logo proof sheet: each direction on linen, on charcoal, tiny, and in use
+   PICTURE the three logo directions themselves, drawn large
+   COLOUR linen #fbfaf7, warm charcoal #24201c, oak #e6d7c1, lamplight #efbf74 (the version 8 palette)
+   TYPE Manrope for the marks + Inter for notes
+   LAYOUT title and how-to choose across the top; one wide band per direction: big mark left, variants right; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#171513);--ink:light-dark(#24201c,#f1ece5);--soft:light-dark(#6e665d,#b1a89d);--line:light-dark(#e7e1d8,#33302b);--panel:light-dark(#f2ede5,#211e1b);--glow:#efbf74}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(32px,5vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2{font-family:Manrope,sans-serif;font-weight:500;letter-spacing:-.03em;line-height:1.1;margin:0}
+h1{font-size:clamp(34px,4.4vw,56px)}
+h2{font-size:clamp(24px,2.6vw,32px)}
+p{margin:0}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 56px;align-items:end}
+.top p{color:var(--soft);font-size:17px;max-width:54ch}
+.dir{border-top:1px solid var(--line)}
+.dir .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px 40px}
+.label{display:flex;align-items:baseline;gap:14px;margin-bottom:18px}
+.label span{font-family:Manrope,sans-serif;font-weight:700;color:var(--glow);font-size:15px}
+.hero{background:#fbfaf7;border:1px solid #e7e1d8;border-radius:10px;min-height:300px;display:grid;place-items:center;padding:40px 24px}
+.note{margin-top:16px;color:var(--soft);font-size:15px;max-width:60ch}
+.vars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-content:start}
+.tile{border-radius:10px;min-height:140px;display:grid;place-items:center;padding:20px;border:1px solid #e7e1d8}
+.tile.dark{background:#24201c;border-color:#24201c}
+.tile.oak{background:#e6d7c1;border-color:#e6d7c1}
+.tile.light{background:#fbfaf7}
+.cap{grid-column:1/-1;font-size:13px;color:var(--soft);margin-top:-4px}
+.inuse{grid-column:1/-1;border:1px solid #e7e1d8;border-radius:10px;background:#fbfaf7;overflow:hidden}
+.inuse .bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 18px;border-bottom:1px solid #e7e1d8;font-size:12px;color:#6e665d}
+.inuse .li{display:flex;align-items:center;gap:12px;padding:14px 18px;font-size:13px;color:#24201c}
+.inuse .li b{display:block;font-weight:600}
+.avatar{width:48px;height:48px;border-radius:50%;background:#24201c;display:grid;place-items:center;flex:none}
+.sq{width:56px;height:56px;border-radius:12px;display:grid;place-items:center}
+svg{display:block;max-width:100%;height:auto}
+.wm{font-family:Manrope,sans-serif;fill:currentColor}
+@media(max-width:820px){.top,.dir .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+<!-- shared symbol: the half-drawn pendant (left half = technical drawing, right half = finished lamp, warm light below) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="pendant" viewBox="0 0 64 64">
+      <line x1="32" y1="4" x2="32" y2="20" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M32 22 A20 20 0 0 0 12 42 L32 42" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M32 22 A20 20 0 0 1 52 42 L32 42 Z" fill="currentColor"/>
+      <circle cx="32" cy="51" r="4" fill="#efbf74"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="band"><div class="wrap top">
+  <h1>Logo proposals for Prime Solutions.</h1>
+  <p>Three directions in the warm Scandinavian style of version 8. Each is shown large, on light and dark, at small size and in use. Tell me which one you like (or which parts to combine), and I will refine it and prepare the final files.</p>
+</div></div>
+
+<!-- A: wordmark -->
+<section class="band dir"><div class="wrap">
+  <div>
+    <div class="label"><span>A</span><h2>Refined wordmark</h2></div>
+    <div class="hero" style="color:#24201c">
+      <svg viewBox="0 0 520 90" width="520" role="img" aria-label="prime solutions."><text class="wm" x="0" y="64" font-size="68" font-weight="600" letter-spacing="-3.4">prime solutions<tspan fill="#efbf74">.</tspan></text></svg>
+    </div>
+    <p class="note">Calm and modern, like the design brands you work for. The lamplight dot is the recognisable detail: a small point of warm light. Easiest to use everywhere; no symbol to explain.</p>
+  </div>
+  <div class="vars">
+    <div class="tile dark" style="color:#f1ece5"><svg viewBox="0 0 520 90" width="260"><text class="wm" x="0" y="64" font-size="68" font-weight="600" letter-spacing="-3.4">prime solutions<tspan fill="#efbf74">.</tspan></text></svg></div>
+    <div class="tile oak" style="color:#24201c"><svg viewBox="0 0 520 90" width="260"><text class="wm" x="0" y="64" font-size="68" font-weight="600" letter-spacing="-3.4">prime solutions<tspan fill="#efbf74">.</tspan></text></svg></div>
+    <div class="tile light" style="color:#24201c"><div class="sq" style="background:#24201c;color:#f1ece5"><svg viewBox="0 0 80 80" width="44"><text class="wm" x="9" y="56" font-size="54" font-weight="600" letter-spacing="-3">p<tspan fill="#efbf74">.</tspan></text></svg></div></div>
+    <div class="tile light" style="color:#24201c"><svg viewBox="0 0 520 90" width="150"><text class="wm" x="0" y="64" font-size="68" font-weight="600" letter-spacing="-3.4">prime solutions<tspan fill="#efbf74">.</tspan></text></svg></div>
+    <p class="cap">On charcoal · on oak · app icon / LinkedIn · small size</p>
+    <div class="inuse">
+      <div class="bar"><span>About us · Quality · Lighting</span><svg viewBox="0 0 520 90" width="130" style="color:#24201c"><text class="wm" x="0" y="64" font-size="68" font-weight="600" letter-spacing="-3.4">prime solutions<tspan fill="#efbf74">.</tspan></text></svg><span>Components · Contact</span></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- B: symbol + name -->
+<section class="band dir"><div class="wrap">
+  <div>
+    <div class="label"><span>B</span><h2>Symbol and name</h2></div>
+    <div class="hero" style="color:#24201c">
+      <svg viewBox="0 0 560 120" width="540" role="img" aria-label="Prime Solutions logo with pendant symbol">
+        <use href="#pendant" x="0" y="0" width="120" height="120"/>
+        <text class="wm" x="140" y="62" font-size="50" font-weight="600" letter-spacing="-2">Prime Solutions</text>
+        <text x="142" y="96" font-family="Inter,sans-serif" font-size="17" font-weight="500" letter-spacing="3.2" fill="#6e665d">DANISH-LED LIGHTING ODM</text>
+      </svg>
+    </div>
+    <p class="note">The symbol tells your story in one picture: the left half of the pendant is a technical drawing, the right half is the finished lamp, with warm light below. "Your drawing, made exactly so." It also works alone as an icon.</p>
+  </div>
+  <div class="vars">
+    <div class="tile dark" style="color:#f1ece5"><svg viewBox="0 0 560 120" width="260"><use href="#pendant" x="0" y="0" width="120" height="120"/><text class="wm" x="140" y="62" font-size="50" font-weight="600" letter-spacing="-2">Prime Solutions</text><text x="142" y="96" font-family="Inter,sans-serif" font-size="17" font-weight="500" letter-spacing="3.2" fill="#cbc1b5">DANISH-LED LIGHTING ODM</text></svg></div>
+    <div class="tile oak" style="color:#24201c"><svg viewBox="0 0 64 64" width="90"><use href="#pendant"/></svg></div>
+    <div class="tile light"><div class="sq" style="background:#24201c;color:#f1ece5"><svg viewBox="0 0 64 64" width="42"><use href="#pendant"/></svg></div></div>
+    <div class="tile light" style="color:#24201c"><svg viewBox="0 0 560 120" width="150"><use href="#pendant" x="0" y="0" width="120" height="120"/><text class="wm" x="140" y="62" font-size="50" font-weight="600" letter-spacing="-2">Prime Solutions</text><text x="142" y="96" font-family="Inter,sans-serif" font-size="17" font-weight="500" letter-spacing="3.2" fill="#6e665d">DANISH-LED LIGHTING ODM</text></svg></div>
+    <p class="cap">On charcoal · symbol alone · app icon / LinkedIn · small size</p>
+    <div class="inuse">
+      <div class="li"><div class="avatar" style="color:#f1ece5"><svg viewBox="0 0 64 64" width="30"><use href="#pendant"/></svg></div><div><b>Prime Solutions Co., Ltd.</b>Danish-led ODM manufacturing of high-end lighting · LinkedIn</div></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- C: classic stacked -->
+<section class="band dir"><div class="wrap">
+  <div>
+    <div class="label"><span>C</span><h2>Classic Scandinavian</h2></div>
+    <div class="hero" style="color:#24201c">
+      <svg viewBox="0 0 440 150" width="420" role="img" aria-label="PRIME SOLUTIONS, Lighting ODM, Denmark and China">
+        <text x="220" y="58" text-anchor="middle" font-family="Manrope,sans-serif" font-size="44" font-weight="300" letter-spacing="14" fill="currentColor">PRIME</text>
+        <text x="220" y="104" text-anchor="middle" font-family="Manrope,sans-serif" font-size="30" font-weight="500" letter-spacing="9.5" fill="currentColor">SOLUTIONS</text>
+        <line x1="150" y1="122" x2="290" y2="122" stroke="#efbf74" stroke-width="2"/>
+        <text x="220" y="143" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" font-weight="500" letter-spacing="3.5" fill="#6e665d">LIGHTING ODM · DK / CN</text>
+      </svg>
+    </div>
+    <p class="note">Spaced capitals with a thin lamplight line: timeless and formal, like an established Danish furniture or lighting house. Feels the most "premium", but is less flexible in small spaces.</p>
+  </div>
+  <div class="vars">
+    <div class="tile dark" style="color:#f1ece5"><svg viewBox="0 0 440 150" width="220"><text x="220" y="58" text-anchor="middle" font-family="Manrope,sans-serif" font-size="44" font-weight="300" letter-spacing="14" fill="currentColor">PRIME</text><text x="220" y="104" text-anchor="middle" font-family="Manrope,sans-serif" font-size="30" font-weight="500" letter-spacing="9.5" fill="currentColor">SOLUTIONS</text><line x1="150" y1="122" x2="290" y2="122" stroke="#efbf74" stroke-width="2"/><text x="220" y="143" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" font-weight="500" letter-spacing="3.5" fill="#cbc1b5">LIGHTING ODM · DK / CN</text></svg></div>
+    <div class="tile oak" style="color:#24201c"><svg viewBox="0 0 440 150" width="220"><text x="220" y="58" text-anchor="middle" font-family="Manrope,sans-serif" font-size="44" font-weight="300" letter-spacing="14" fill="currentColor">PRIME</text><text x="220" y="104" text-anchor="middle" font-family="Manrope,sans-serif" font-size="30" font-weight="500" letter-spacing="9.5" fill="currentColor">SOLUTIONS</text><line x1="150" y1="122" x2="290" y2="122" stroke="#efbf74" stroke-width="2"/></svg></div>
+    <div class="tile light"><div class="sq" style="background:#24201c;color:#f1ece5"><svg viewBox="0 0 80 80" width="44"><text x="40" y="49" text-anchor="middle" font-family="Manrope,sans-serif" font-size="26" font-weight="400" letter-spacing="4" fill="currentColor">PS</text><line x1="24" y1="60" x2="56" y2="60" stroke="#efbf74" stroke-width="2"/></svg></div></div>
+    <div class="tile light" style="color:#24201c"><svg viewBox="0 0 440 150" width="130"><text x="220" y="58" text-anchor="middle" font-family="Manrope,sans-serif" font-size="44" font-weight="300" letter-spacing="14" fill="currentColor">PRIME</text><text x="220" y="104" text-anchor="middle" font-family="Manrope,sans-serif" font-size="30" font-weight="500" letter-spacing="9.5" fill="currentColor">SOLUTIONS</text><line x1="150" y1="122" x2="290" y2="122" stroke="#efbf74" stroke-width="2"/></svg></div>
+    <p class="cap">On charcoal · on oak · app icon / LinkedIn · small size</p>
+    <div class="inuse">
+      <div class="bar" style="justify-content:center"><svg viewBox="0 0 440 150" width="120" style="color:#24201c"><text x="220" y="58" text-anchor="middle" font-family="Manrope,sans-serif" font-size="44" font-weight="300" letter-spacing="14" fill="currentColor">PRIME</text><text x="220" y="104" text-anchor="middle" font-family="Manrope,sans-serif" font-size="30" font-weight="500" letter-spacing="9.5" fill="currentColor">SOLUTIONS</text><line x1="150" y1="122" x2="290" y2="122" stroke="#efbf74" stroke-width="2"/></svg></div>
+    </div>
+  </div>
+</div></section>
+
+<div class="band" style="border-top:1px solid var(--line)"><div class="wrap">
+  <p style="color:var(--soft);max-width:70ch">My recommendation: <b style="color:var(--ink)">B, symbol and name.</b> It is the only one that tells your story (drawing to finished lamp) and gives you a strong icon for LinkedIn, email and packaging. A is the safest and most flexible choice. These are first proposals; colours, wording and details can all change.</p>
+</div></div>
